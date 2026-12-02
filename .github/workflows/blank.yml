@@ -42,7 +42,6 @@ jobs:
       - name: Build Android project
         run: |
           cd "$PROJECT_DIR"
-                    cd "$PROJECT_DIR"
           npm install --legacy-peer-deps
           npm run build
           npm install --legacy-peer-deps @capacitor/cli @capacitor/android @capacitor/core
