@@ -42,9 +42,10 @@ jobs:
       - name: Build Android project
         run: |
           cd "$PROJECT_DIR"
-          npm install --legacy-peer-deps @capacitor/cli @capacitor/android
+                    cd "$PROJECT_DIR"
+          npm install --legacy-peer-deps
           npm run build
-          npm install --no-save --legacy-peer-deps @capacitor/cli
+          npm install --legacy-peer-deps @capacitor/cli @capacitor/android @capacitor/core
           npx cap sync android
           cd android
           chmod +x gradlew
