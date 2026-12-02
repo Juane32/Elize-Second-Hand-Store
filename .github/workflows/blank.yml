@@ -42,7 +42,7 @@ jobs:
       - name: Build Android project
         run: |
           cd "$PROJECT_DIR"
-          npm install --no-save --legacy-peer-deps @capacitor/cli @capacitor/android
+          npm install --legacy-peer-deps @capacitor/cli @capacitor/android
           npm run build
           npm install --no-save --legacy-peer-deps @capacitor/cli
           npx cap sync android
