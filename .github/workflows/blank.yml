@@ -46,7 +46,7 @@ jobs:
           npm run build
           npm install --legacy-peer-deps @capacitor/cli @capacitor/android @capacitor/core
                     rm -rf android
-          npx cap add androi
+          npx cap add android
                     npx cap sync android
           cat >> android/build.gradle <<'EOF'
           subprojects {
