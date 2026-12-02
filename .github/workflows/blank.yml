@@ -44,6 +44,7 @@ jobs:
           cd "$PROJECT_DIR"
           npm install --legacy-peer-deps
           npm run build
+          npm install --no-save --legacy-peer-deps @capacitor/cli
           npx cap sync android
           cd android
           chmod +x gradlew
