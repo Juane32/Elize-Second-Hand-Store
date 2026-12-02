@@ -45,9 +45,10 @@ jobs:
           npm install --legacy-peer-deps
           npm run build
           npm install --legacy-peer-deps @capacitor/cli @capacitor/android @capacitor/core
+                    rm -rf android
+          npx cap add android
           npx cap sync android
           cd android
-          ls -la
           chmod +x gradlew
           ./gradlew assembleDebug
 
